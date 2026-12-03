@@ -17,11 +17,13 @@ holding the detail. A close replaces this file through `checkpoint.py`; it never
 Previous checkpoints: [HISTORY](HISTORY.md). Register: [TASKS](TASKS.md).
 
 ## Status
+- 2026-12-02: v4.4.2 (H-EP01 entry checker fix, PR #94) version and pins prepared on branch `release/4.4.2` ([RELEASE-4.4.2](RELEASE-4.4.2.md)); waits on Sal's tag.
 - main is v4.4.1, published 2026-11-26 and installed on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md); 4.4.0: [RELEASE-4.4.0](RELEASE-4.4.0.md)). Second machine owed (Sal).
 - This file was compacted from the stacked November 23 checkpoint; the carry-forward ledger is in [PR #86](https://github.com/PossibLaw/possibnow-dev-harness/pull/86)'s body.
 
 ## Recent work
-- 2026-12-02 H-EP01: entry checker ignores `@` inside code spans and fenced code blocks; PR open, release 4.4.2 follows the merge (PLAN, TEST)
+- 2026-12-02 v4.4.2 version and pins (branch `release/4.4.2`; [RELEASE-4.4.2](RELEASE-4.4.2.md))
+- 2026-12-02 H-EP01: entry checker ignores `@` inside code spans and fenced code blocks ([PR #94](https://github.com/PossibLaw/possibnow-dev-harness/pull/94), merged)
 - 2026-11-26 v4.4.1 published; marketplace, plugins and Codex guards updated on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md), [PR #92](https://github.com/PossibLaw/possibnow-dev-harness/pull/92))
 - 2026-11-26 H-GR86: Bash guard follows `cd`, ignores heredocs and redirections ([PR #91](https://github.com/PossibLaw/possibnow-dev-harness/pull/91), merged)
 - 2026-11-26 v4.4.0 published; marketplace, plugins and Codex guards updated on the first machine ([RELEASE-4.4.0](RELEASE-4.4.0.md), [PR #87](https://github.com/PossibLaw/possibnow-dev-harness/pull/87))
