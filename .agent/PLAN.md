@@ -10,7 +10,14 @@ memory:
   tags: [plan]
 ---
 
-# Current (December 2, 2026): H-EP01 entry checker ignores code spans and fences
+# Current (December 2, 2026): release v4.4.2
+
+Sal asked to release the H-EP01 fix (PR #94, merged). Version and pins 4.4.1 → 4.4.2 on
+branch `release/4.4.2`. Evals: R442-1 installer fixtures and bootstrap pin report 4.4.2
+(failing first); R442-2 full suite, verify-pack and plugin validation pass; R442-3 after
+Sal's tag: public bootstrap matches tag bytes ([RELEASE-4.4.2](RELEASE-4.4.2.md)).
+
+# Earlier (December 2, 2026): H-EP01 entry checker ignores code spans and fences (PR #94, merged)
 
 The owner asked to fix the entry checker's false positives, tests first, then release 4.4.2.
 `scripts/entry_policy.py` read any `@token` as an eager import, including text inside

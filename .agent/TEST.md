@@ -40,6 +40,11 @@ verified public command, commit, file preservation, repeat behavior, and rollbac
 against a customized fixture; changed-file and path-traversal refusals delete nothing.
 Nested symlink/non-directory preflight makes no target writes. Shell helper remains executable.
 
+## v4.4.2 release validation (December 2, 2026)
+- R442-1: installer tests repointed to 4.4.2 failed first (8 failed, 12 passed); after the pin bump, 20 passed.
+- R442-2: full suite 584 passed, 5 skipped; verify-pack DONE; `claude plugin validate .` passed.
+- R442-3 (public bootstrap from the tag) runs after Sal tags; recorded in RELEASE-4.4.2.md.
+
 ## H-EP01 entry checker: code spans and fences (December 2, 2026)
 
 - Failing first: 9 new tests in `tests/harness/test_entries.py`; 5 failed before the fix (code spans, a double-backtick span, backtick and tilde fences), while the email and must-reject cases already passed.

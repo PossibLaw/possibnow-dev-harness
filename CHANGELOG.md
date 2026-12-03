@@ -1,6 +1,8 @@
 # CHANGELOG
 
-## Unreleased
+## 4.4.2 — 2026-12-02 — The entry checker ignores code spans and fenced code blocks
+
+Bootstrap and pack pinned to v4.4.2.
 
 - **The entry checker ignores code spans and fenced code blocks** (H-EP01). `scripts/entry_policy.py` treated any `@token` as an eager import, so a scoped package name such as `` `@scope/package` `` or a role handle such as `` `@reviewer` `` blocked an entry. Claude Code skips imports inside code spans and fenced code blocks ([memory docs](https://code.claude.com/docs/en/memory)), so the checker now removes them before its search. A bare `@path` in prose is still rejected, including after a closed fence or an unmatched backtick. Nine new tests, written failing first.
 
