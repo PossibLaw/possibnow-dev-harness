@@ -10,7 +10,18 @@ memory:
   tags: [plan]
 ---
 
-# Current (November 26, 2026): release v4.4.1
+# Current (December 2, 2026): H-EP01 entry checker ignores code spans and fences
+
+The owner asked to fix the entry checker's false positives, tests first, then release 4.4.2.
+`scripts/entry_policy.py` read any `@token` as an eager import, including text inside
+code spans and fenced code blocks, which Claude Code does not parse as imports
+(https://code.claude.com/docs/en/memory: "Import parsing skips Markdown code spans and
+fenced code blocks"). Evals: EP01-1 code spans (single and double backtick), backtick
+and tilde fences, and email addresses pass; EP01-2 a bare `@path` outside code, after a
+closed fence, or after an unmatched backtick is still rejected; EP01-3 full suite and
+verify-pack pass. Ships unreleased; release 4.4.2 follows the merge.
+
+# Earlier (November 26, 2026): release v4.4.1
 
 Sal asked to cut 4.4.1 for the H-GR86 guard fix (PR #91). Version and pins 4.4.0 → 4.4.1
 on branch `release/4.4.1`. Evals: R441-1 installer fixtures and bootstrap pin report 4.4.1

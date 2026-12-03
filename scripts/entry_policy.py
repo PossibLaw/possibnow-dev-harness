@@ -5,6 +5,11 @@ import sys
 from pathlib import Path
 
 LIMIT = 150
+# Claude Code skips imports inside fenced code blocks and code spans, so literal
+# `@` text there (package names, role handles) is not an eager import. An
+# unclosed fence runs to the end of the file, as in CommonMark.
+FENCE = re.compile(rb'^ {0,3}(`{3,}|~{3,}).*?(?:^ {0,3}\1[`~]*[ \t]*$|\Z)', re.M | re.S)
+SPAN = re.compile(rb'(?<!`)(`+)(?!`).*?(?<!`)\1(?!`)', re.S)
 
 
 def physical_lines(data):
@@ -16,7 +21,8 @@ def validate(data, label):
     if count > LIMIT:
         raise ValueError(f'{label}: {count} physical lines exceeds {LIMIT}')
     # No eager @file imports, even inline ones. Email addresses are not imports.
-    if re.search(rb'(?:^|[\s`])@[^\s`]+', data, re.M):
+    prose = SPAN.sub(b' ', FENCE.sub(b' ', data))
+    if re.search(rb'(?:^|[\s`])@[^\s`]+', prose, re.M):
         raise ValueError(f'{label}: eager instruction import; use a task-specific Markdown route')
     return count
 
