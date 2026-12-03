@@ -45,3 +45,33 @@ def test_extensionless_inline_import_is_rejected(tmp_path):
 def test_no_automatically_loaded_rules_or_memory_are_shipped():
     for relative in ('.claude/rules', '.cursor/rules', 'AGENTS.override.md', 'CLAUDE.local.md'):
         assert not (ROOT / 'packs/project' / relative).exists()
+
+
+# H-EP01: Claude Code skips imports inside Markdown code spans and fenced code
+# blocks (https://code.claude.com/docs/en/memory), so literal `@` text there is
+# not an eager import. Bare `@token` outside code still is.
+def _check(tmp_path, text):
+    p = tmp_path / 'CLAUDE.md'
+    p.write_text(text)
+    return subprocess.run([sys.executable, str(CHECK), str(p)], capture_output=True).returncode
+
+
+@pytest.mark.parametrize('text', [
+    'Framework: Astro 5 (`@astrojs/sitemap`).\n',
+    'Invoke each role by its `@reviewer` handle.\n',
+    'Double span: ``a `@README` b`` stays literal.\n',
+    '```bash\nnpm install @astrojs/sitemap\n```\n',
+    '~~~\n@docs/handbook.md\n~~~\n',
+    'Mail someone@example.com for access.\n',
+])
+def test_code_spans_fences_and_emails_are_not_imports(tmp_path, text):
+    assert _check(tmp_path, text) == 0
+
+
+@pytest.mark.parametrize('text', [
+    'Literal `@x` here, but @docs/handbook.md is an import.\n',
+    '```\nfenced\n```\n@README\n',
+    'Unclosed `span then @README\n',
+])
+def test_imports_outside_code_are_still_rejected(tmp_path, text):
+    assert _check(tmp_path, text) == 1

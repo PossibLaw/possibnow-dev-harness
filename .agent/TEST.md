@@ -40,6 +40,12 @@ verified public command, commit, file preservation, repeat behavior, and rollbac
 against a customized fixture; changed-file and path-traversal refusals delete nothing.
 Nested symlink/non-directory preflight makes no target writes. Shell helper remains executable.
 
+## H-EP01 entry checker: code spans and fences (December 2, 2026)
+
+- Failing first: 9 new tests in `tests/harness/test_entries.py`; 5 failed before the fix (code spans, a double-backtick span, backtick and tilde fences), while the email and must-reject cases already passed.
+- After the fix: `tests/harness/test_entries.py` 21 passed. Full suite (`tests/guardrails tests/installer tests/harness`): 584 passed, 5 skipped. `scripts/verify-pack.sh`: DONE.
+- Sample check: a 150-line entry that writes role handles as `` `@name` `` code spans passes the import check; before the fix it was refused.
+
 ## Measurements (not tokens or money)
 
 | Entry | Before lines / words / bytes | After lines / words / bytes |
