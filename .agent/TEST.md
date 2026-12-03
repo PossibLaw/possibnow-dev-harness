@@ -43,7 +43,7 @@ Nested symlink/non-directory preflight makes no target writes. Shell helper rema
 ## v4.4.2 release validation (December 2, 2026)
 - R442-1: installer tests repointed to 4.4.2 failed first (8 failed, 12 passed); after the pin bump, 20 passed.
 - R442-2: full suite 584 passed, 5 skipped; verify-pack DONE; `claude plugin validate .` passed.
-- R442-3 (public bootstrap from the tag) runs after Sal tags; recorded in RELEASE-4.4.2.md.
+- R442-3: public bootstrap byte-identical to the tag; customized files preserved; repeat install unchanged; installed plugin files match the tag (RELEASE-4.4.2.md).
 
 ## H-EP01 entry checker: code spans and fences (December 2, 2026)
 
