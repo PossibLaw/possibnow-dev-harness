@@ -17,6 +17,9 @@ branch `release/4.4.2`. Evals: R442-1 installer fixtures and bootstrap pin repor
 (failing first); R442-2 full suite, verify-pack and plugin validation pass; R442-3 after
 Sal's tag: public bootstrap matches tag bytes ([RELEASE-4.4.2](RELEASE-4.4.2.md)).
 
+Completed 2026-12-02: merged, tagged and published on Sal's word; R442-3 passed; marketplace PR #20
+merged; user and home-project plugins at 4.4.2. Trazomo local left at 4.4.1 (Sal).
+
 # Earlier (December 2, 2026): H-EP01 entry checker ignores code spans and fences (PR #94, merged)
 
 The owner asked to fix the entry checker's false positives, tests first, then release 4.4.2.

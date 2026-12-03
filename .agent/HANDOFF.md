@@ -17,12 +17,12 @@ holding the detail. A close replaces this file through `checkpoint.py`; it never
 Previous checkpoints: [HISTORY](HISTORY.md). Register: [TASKS](TASKS.md).
 
 ## Status
-- 2026-12-02: v4.4.2 (H-EP01 entry checker fix, PR #94) version and pins prepared on branch `release/4.4.2` ([RELEASE-4.4.2](RELEASE-4.4.2.md)); waits on Sal's tag.
-- main is v4.4.1, published 2026-11-26 and installed on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md); 4.4.0: [RELEASE-4.4.0](RELEASE-4.4.0.md)). Second machine owed (Sal).
+- main is v4.4.2, published 2026-12-02 and installed on the first machine (user and home project; Trazomo local left at 4.4.1 on Sal's word) ([RELEASE-4.4.2](RELEASE-4.4.2.md)). Second machine owed (Sal).
+- Previous: v4.4.1, published 2026-11-26 and installed on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md); 4.4.0: [RELEASE-4.4.0](RELEASE-4.4.0.md)). Second machine owed (Sal).
 - This file was compacted from the stacked November 23 checkpoint; the carry-forward ledger is in [PR #86](https://github.com/PossibLaw/possibnow-dev-harness/pull/86)'s body.
 
 ## Recent work
-- 2026-12-02 v4.4.2 version and pins (branch `release/4.4.2`; [RELEASE-4.4.2](RELEASE-4.4.2.md))
+- 2026-12-02 v4.4.2 published; marketplace PR #20 merged; plugins updated on the first machine ([RELEASE-4.4.2](RELEASE-4.4.2.md), [PR #95](https://github.com/PossibLaw/possibnow-dev-harness/pull/95))
 - 2026-12-02 H-EP01: entry checker ignores `@` inside code spans and fenced code blocks ([PR #94](https://github.com/PossibLaw/possibnow-dev-harness/pull/94), merged)
 - 2026-11-26 v4.4.1 published; marketplace, plugins and Codex guards updated on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md), [PR #92](https://github.com/PossibLaw/possibnow-dev-harness/pull/92))
 - 2026-11-26 H-GR86: Bash guard follows `cd`, ignores heredocs and redirections ([PR #91](https://github.com/PossibLaw/possibnow-dev-harness/pull/91), merged)
@@ -36,12 +36,12 @@ Previous checkpoints: [HISTORY](HISTORY.md). Register: [TASKS](TASKS.md).
 - 2026-11-13 v4.3.6 published: PRs #66, #70, #72, #74 ([RELEASE-4.3.6](RELEASE-4.3.6.md))
 
 ## Unresolved work
-- Second machine (unreachable 2026-11-26): update the plugin to 4.4.1, refresh Codex guards if installed, apply the `~/.claude/hooks/context-guard.py` one-line wording edit (logged in `~/.claude/CHANGELOG.md`, 2026-11-25). UNCONFIRMED until done (Sal; [RELEASE-4.4.0](RELEASE-4.4.0.md)).
+- Second machine (unreachable 2026-11-26): update the plugin to 4.4.2, refresh Codex guards if installed, apply the `~/.claude/hooks/context-guard.py` one-line wording edit (logged in `~/.claude/CHANGELOG.md`, 2026-11-25). UNCONFIRMED until done (Sal; [RELEASE-4.4.0](RELEASE-4.4.0.md)).
 - Customized installed projects need their own reviewed migration (H-MIG01, [#51](https://github.com/PossibLaw/possibnow-dev-harness/issues/51); Sal). Live client compliance and semantic optimize apply: UNCONFIRMED since v4.2.1.
 - Codex: no linked-issue or takeover hook; a Codex autonomous run stays guarded until its marker is removed by hand (H-CDX01, [#55](https://github.com/PossibLaw/possibnow-dev-harness/issues/55)). Codex parity of the Pocock-derived skills: UNCONFIRMED.
 - Morning brief answers and the "close stale" proposal (H-TR02, [#54](https://github.com/PossibLaw/possibnow-dev-harness/issues/54); Sal). Apply with `answering-the-morning-brief`.
 - Widen Trazomo's Claude Code check and freshness watch to other tool modules (H-FR03, [#53](https://github.com/PossibLaw/possibnow-dev-harness/issues/53); Sal decides after a few Claude work-order PRs).
-- Owed after v4.4.1: restart running Claude sessions; run `/hooks` in Codex once if it asks to re-trust ([RELEASE-4.4.0](RELEASE-4.4.0.md)).
+- Owed after v4.4.2: restart running Claude sessions; run `/hooks` in Codex once if it asks to re-trust ([RELEASE-4.4.0](RELEASE-4.4.0.md)).
 - Second machine: private Git login unavailable; its checkout was updated by verified Git bundle ([RELEASE-4.3.8](RELEASE-4.3.8.md)). Follow up on authentication.
 - Scheduled jobs moving to an always-on second machine: tracked privately (operator's Aleph issue and private runbook).
 - Autonomous queue of October 28: auto-131 and auto-790 started; Aleph #142, #168 and Trazomo #851, #866 queued. Their outcome is UNCONFIRMED. Next, when the batch merges cleanly: add paths to the 36 "no paths named" issues (Sal approved; via register PRs where a register is the source).

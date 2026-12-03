@@ -8,7 +8,7 @@ Peeled commit: `6a164e61b44a07eb85c798e9db0f8a207f5bd09d`, PR #95 merge; CI `ver
 passed on that commit before tagging.
 Payload: PR #94 (H-EP01): the entry checker ignores `@` inside Markdown code spans and
 fenced code blocks; a bare `@path` in prose is still rejected.
-Marketplace: PossibLaw/PossibLaw-Plugins PR #20 (entry 4.4.1 → 4.4.2); pending merge.
+Marketplace: PossibLaw/PossibLaw-Plugins PR #20 merged (`108da15`); entry is 4.4.2.
 
 ## Pre-tag validation
 - R442-1: installer tests pointed at 4.4.2 failed first (8 failed, 12 passed), then
@@ -27,7 +27,12 @@ installation changed no bytes or mtimes (114 files). The installed
 `@README`.
 
 ## Installed rollout (first machine)
-- Pending the marketplace merge (PR #20).
+- Marketplace refreshed; user scope and project scope at the home folder updated 4.4.1 →
+  4.4.2. All 200 installed plugin files match the tag byte for byte (plugin and hook
+  manifests and `entry_policy.py` included).
+- Not updated: the Trazomo local registration stays at 4.4.1 (Sal: don't touch Trazomo
+  yet); older worktree-local registrations are unchanged, as in earlier rollouts.
+- Restart running Claude sessions to load 4.4.2.
 
 ## Follow-ups
 - Second machine: plugin update to 4.4.2 owed with the earlier 4.4.0/4.4.1 items (Sal).
