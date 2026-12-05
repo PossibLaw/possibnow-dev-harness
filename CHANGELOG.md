@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## Unreleased
+
+- **MIT license added** (`LICENSE`, Copyright (c) 2026 PossibLaw), with a License section in the README: use at your own risk, provided as is, without warranty. The repo was public with no license file (Sal, Dec 5).
+
 ## 4.4.2 — 2026-12-02 — The entry checker ignores code spans and fenced code blocks
 
 Bootstrap and pack pinned to v4.4.2.
