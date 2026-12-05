@@ -173,3 +173,7 @@ Optional global defaults under packs/global and install-global.sh are separate;
 this project update does not run them. No memory backend or new client runtime
 adapter is introduced. The former plugin id was possiblaw-starter; historical
 release notes retain that name for provenance.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Use at your own risk: the harness is provided as is, without warranty of any kind.
