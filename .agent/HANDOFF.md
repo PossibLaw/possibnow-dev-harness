@@ -22,6 +22,8 @@ Previous checkpoints: [HISTORY](HISTORY.md). Register: [TASKS](TASKS.md).
 - This file was compacted from the stacked November 23 checkpoint; the carry-forward ledger is in [PR #86](https://github.com/PossibLaw/possibnow-dev-harness/pull/86)'s body.
 
 ## Recent work
+- 2026-12-29 Cross-repo GitHub issue & board reconciliation across all 5 synced repos; `#99` folded into [PossibLaw/aleph#189](https://github.com/PossibLaw/aleph/issues/189) (branch `issues-clean-up`)
+- 2026-12-05 MIT license added ([PR #98](https://github.com/PossibLaw/possibnow-dev-harness/pull/98), merged)
 - 2026-12-02 v4.4.2 published; marketplace PR #20 merged; plugins updated on the first machine ([RELEASE-4.4.2](RELEASE-4.4.2.md), [PR #95](https://github.com/PossibLaw/possibnow-dev-harness/pull/95))
 - 2026-12-02 H-EP01: entry checker ignores `@` inside code spans and fenced code blocks ([PR #94](https://github.com/PossibLaw/possibnow-dev-harness/pull/94), merged)
 - 2026-11-26 v4.4.1 published; marketplace, plugins and Codex guards updated on the first machine ([RELEASE-4.4.1](RELEASE-4.4.1.md), [PR #92](https://github.com/PossibLaw/possibnow-dev-harness/pull/92))
@@ -80,4 +82,4 @@ Previous checkpoints: [HISTORY](HISTORY.md). Register: [TASKS](TASKS.md).
 6. Watch the October 28 autonomous batch; then add paths to the near-miss issues.
 
 ## Sprint / Git Cycle
-- Branch `docs/release-4.4.1-receipt` off main 865bcf6 (PR #92 merge, tagged v4.4.1).
+- Branch `issues-clean-up` off main `6d4c6a2` (PR #98 merge, MIT license; v4.4.2 tagged at `6a164e6`).
